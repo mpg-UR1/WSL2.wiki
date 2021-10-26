@@ -21,7 +21,9 @@ sudo service mysql stop
 
 sudo usermod -d /var/lib/mysql/ mysql
 
-sudo service mysql start sudo service mysql status
+sudo service mysql start
+
+sudo service mysql status
 
 sudo service apache2 --full-restart
 
