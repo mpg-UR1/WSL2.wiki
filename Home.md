@@ -10,8 +10,6 @@ composer.json -> "drush/drush": "8.x", #l163
 
 docker-compose-v1 -p ur1_external --project-directory ./.docker/ -f ./.docker/docker-compose.yml up -d
 
-sudo service apache2 --full-restart
-
 ## drush
 drush -install (composer v1 ?) composer require drush/drush:8.x
 
@@ -24,6 +22,8 @@ sudo service mysql stop
 sudo usermod -d /var/lib/mysql/ mysql
 
 sudo service mysql start sudo service mysql status
+
+sudo service apache2 --full-restart
 
 ## dev container : 
 *sudo apt install docker sudo apt install docker-compose
