@@ -15,7 +15,7 @@ sudo service apache2 --full-restart
 ## drush
 drush -install (composer v1 ?) composer require drush/drush:8.x
 
-erreur drush accès database
+## erreur drush accès database
 
 sudo apt-get install mysql-server
 
