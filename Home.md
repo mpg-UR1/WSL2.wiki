@@ -1,8 +1,8 @@
 ## composer :
-* install composer 
+install composer 
 [https://getcomposer.org/doc/00-intro.md ](https://getcomposer.org/doc/00-intro.md )
 
-* composer v1 et V2 simultanément
+composer v1 et V2 simultanément
 [ https://joostvanveen.com/run-composer-1-and-2-simultaniously]( https://joostvanveen.com/run-composer-1-and-2-simultaniously)
 
 
