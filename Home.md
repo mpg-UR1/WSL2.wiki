@@ -26,7 +26,7 @@ sudo service mysql start sudo service mysql status
 sudo service apache2 --full-restart
 
 ## dev container : 
-*sudo apt install docker sudo apt install docker-compose
+sudo apt install docker sudo apt install docker-compose
 
 si erreur de CSS après install de Drupal 
 
