@@ -61,9 +61,10 @@ pour démarrer systemd depuis wsl2 `genie -s`
 si erreur de CSS après install de Drupal 
 -> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
 * installer lsb `sudo apt install lsb-core`
+
 .htaccess -> #Header always set X-Content-Type-Options nosniff
 
-OU
+OU (fonctionne ici)
 
 Dans settings.local.php in your settings.php
 
