@@ -25,7 +25,7 @@ sudo service mysql start
 
 sudo service mysql status
 
-*** problème apache2 et servername
+### problème apache2 et servername
 
 `sudo nano /etc/apache2/apache2.conf`
 
