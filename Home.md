@@ -25,6 +25,16 @@ sudo service mysql start
 
 sudo service mysql status
 
+*** problème apache2 et servername
+
+`sudo nano /etc/apache2/apache2.conf`
+
+`Add to end of file : ServerName localhost`
+
+
+`sudo service apache2 restart`
+
+
 sudo service apache2 --full-restart
 
 ## dev container : 
