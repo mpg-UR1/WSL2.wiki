@@ -67,3 +67,6 @@ si erreur de CSS après install de Drupal
 # Infos aides installation wsl2
 
 [https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5](https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5)
+
+# Gulp
+`npx gulp`
