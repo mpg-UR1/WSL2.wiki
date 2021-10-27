@@ -63,6 +63,22 @@ si erreur de CSS après install de Drupal
 * installer lsb `sudo apt install lsb-core`
 .htaccess -> #Header always set X-Content-Type-Options nosniff
 
+OU
+
+Dans settings.local.php in your settings.php
+
+`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {`
+  `include $app_root . '/' . $site_path . '/settings.local.php';`
+`}`
+
+ ONLY in your local settings.local.php (not on your live enviroment) :
+
+`$config['system.performance']['css']['preprocess'] = FALSE;`
+`$config['system.performance']['js']['preprocess'] = FALSE;`
+
+NOTE: those settings can probably be found in sites/default.settings.local.php which you can copy to sites/default/settings.local.php and make use of. ([lien stack](https://drupal.stackexchange.com/questions/221268/how-to-disable-aggregation-from-either-drush-or-phpmyadmin)
+
+
 
 # Infos aides installation wsl2
 
