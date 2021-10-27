@@ -33,3 +33,9 @@ sudo apt install docker sudo apt install docker-compose
 si erreur de CSS après install de Drupal 
 
 .htaccess -> #Header always set X-Content-Type-Options nosniff
+
+# Ubuntu
+## apt-fast
+*sudo add-apt-repository ppa:apt-fast/stable 
+*sudo apt-get update
+*sudo apt-get install apt-fast  
