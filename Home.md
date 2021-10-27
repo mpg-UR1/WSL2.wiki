@@ -41,7 +41,7 @@ sudo apt install docker sudo apt install docker-compose
 ### installation systemd sur WSL
 [https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950](https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950)
 
-pour démarrer systemd depuis wsl2 'genie -s'
+pour démarrer systemd depuis wsl2 `genie -s`
 
 si erreur de CSS après install de Drupal 
 -> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
