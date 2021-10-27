@@ -34,9 +34,9 @@ sudo apt install docker sudo apt install docker-compose
 
 # Ubuntu
 ## apt-fast
-*sudo add-apt-repository ppa:apt-fast/stable 
-*sudo apt-get update
-*sudo apt-get install apt-fast  
+* sudo add-apt-repository ppa:apt-fast/stable 
+* sudo apt-get update
+* sudo apt-get install apt-fast  
 
 ### installation systemd sur WSL
 [https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950](https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950)
