@@ -49,3 +49,8 @@ si erreur de CSS après install de Drupal
 -> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
 * installer lsb `sudo apt install lsb-core`
 .htaccess -> #Header always set X-Content-Type-Options nosniff
+
+
+# Infos aides installation wsl2
+
+[https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5](https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5)
