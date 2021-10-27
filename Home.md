@@ -30,12 +30,18 @@ sudo service apache2 --full-restart
 ## dev container : 
 sudo apt install docker sudo apt install docker-compose
 
-si erreur de CSS après install de Drupal 
 
-.htaccess -> #Header always set X-Content-Type-Options nosniff
 
 # Ubuntu
 ## apt-fast
 *sudo add-apt-repository ppa:apt-fast/stable 
 *sudo apt-get update
 *sudo apt-get install apt-fast  
+
+### installation systemd sur WSL
+[https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950](https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950)
+
+si erreur de CSS après install de Drupal 
+-> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
+* installer lsb `sudo apt install lsb-core`
+.htaccess -> #Header always set X-Content-Type-Options nosniff
