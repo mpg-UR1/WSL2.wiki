@@ -29,7 +29,7 @@ sudo service mysql status
 
 `sudo nano /etc/apache2/apache2.conf`
 
-`Add to end of file : ServerName localhost`
+Ajouter à la fin du fichier : `ServerName localhost`
 
 
 `sudo service apache2 restart`
