@@ -31,6 +31,9 @@ sudo service mysql status
 
 Ajouter à la fin du fichier : `ServerName localhost`
 
+Déterminer quel programme est branché sur le port qu'utilise Apache : [https://www.digitalocean.com/community/tutorials/apache-network-error-ah00072-make_sock-could-not-bind-to-address](https://www.digitalocean.com/community/tutorials/apache-network-error-ah00072-make_sock-could-not-bind-to-address)
+
+Changer les ports sur nginx : [lien](https://ubiq.co/tech-blog/change-nginx-port-number-ubuntu/)
 
 `sudo service apache2 restart`
 
