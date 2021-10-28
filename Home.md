@@ -79,7 +79,9 @@ Dans settings.local.php in your settings.php
 
 NOTE: those settings can probably be found in sites/default.settings.local.php which you can copy to sites/default/settings.local.php and make use of. ([lien stack](https://drupal.stackexchange.com/questions/221268/how-to-disable-aggregation-from-either-drush-or-phpmyadmin)
 
+### Problèmes création de dossiers/fichiers (permissions) :
 
+* `cd 'RACINE_PROJET'/.../sites` * `sudo chown www-data:www-data -R default`
 
 # Infos aides installation wsl2
 
