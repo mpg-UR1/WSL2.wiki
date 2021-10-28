@@ -81,7 +81,9 @@ NOTE: those settings can probably be found in sites/default.settings.local.php w
 
 ### Problèmes création de dossiers/fichiers (permissions) :
 
-* `cd 'RACINE_PROJET'/.../sites` * `sudo chown www-data:www-data -R default`
+* `cd 'RACINE_PROJET'/.../sites` 
+
+* `sudo chown www-data:www-data -R default`
 
 # Infos aides installation wsl2
 
