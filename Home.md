@@ -41,8 +41,8 @@ Changer les ports sur nginx : [lien](https://ubiq.co/tech-blog/change-nginx-port
 
 `sudo service apache2 restart`
 
+`sudo service apache2 --full-restart`
 
-sudo service apache2 --full-restart
 
 ## dev container : 
 sudo apt install docker sudo apt install docker-compose
@@ -56,6 +56,15 @@ sudo apt install docker sudo apt install docker-compose
 `sudo apt-get update`
 
 `sudo apt-get install apt-fast`  
+
+
+### Problèmes MySQL et Drush
+
+`sudo apt-get install php7.0-mysql`
+
+`sudo phpenmod pdo_mysql`
+
+`sudo service apache2 restart`
 
 ### installation systemd sur WSL
 [https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950](https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950)
