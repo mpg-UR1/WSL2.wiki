@@ -87,6 +87,10 @@ NOTE: those settings can probably be found in sites/default.settings.local.php w
 
 * `sudo chown www-data:www-data -R default`
 
+### Problèmes création de dossiers/fichiers depuis VSCode :
+
+* `sudo chown -R *user_name* /chemin_dossier`
+
 # Infos aides installation wsl2
 
 [https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5](https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5)
