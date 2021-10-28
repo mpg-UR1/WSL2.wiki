@@ -93,3 +93,8 @@ NOTE: those settings can probably be found in sites/default.settings.local.php w
 
 # Gulp
 `npx gulp`
+
+# Windows
+Accéder aux dossiers/fichiers wsl depuis Windows 
+
+(depuis l'explorateur Windows, dans la barre :) `\\wsl$\`
