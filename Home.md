@@ -25,6 +25,10 @@ sudo service mysql start
 
 sudo service mysql status
 
+Dans settings.php, remplacer l'host par 
+
+`'host' => php_sapi_name() == 'cli' ? '127.0.0.1' : 'localhost',`
+
 ### problème apache2 et servername
 
 `sudo nano /etc/apache2/apache2.conf`
