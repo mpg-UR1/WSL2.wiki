@@ -107,6 +107,12 @@ NOTE: those settings can probably be found in sites/default.settings.local.php w
 
 * `sudo chown -R *user_name* /chemin_dossier`
 
+### MySQL
+
+`mysql -help`
+Default options are read from the following files in the given order:
+/etc/my.cnf /etc/mysql/my.cnf ~/.my.cnf 
+
 # Infos aides installation wsl2
 
 [https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5](https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5)
