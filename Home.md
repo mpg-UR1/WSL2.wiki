@@ -28,6 +28,8 @@ drush -install (composer v1 ?) composer require drush/drush:8.x
 
 `sudo service mysql status`
 
+`sudo service mysql restart`
+
 Dans settings.php, remplacer l'host par 
 
 `'host' => php_sapi_name() == 'cli' ? '127.0.0.1' : 'localhost',`
