@@ -11,7 +11,9 @@ composer.json -> "drush/drush": "8.x", #l163
 docker-compose-v1 -p ur1_external --project-directory ./.docker/ -f ./.docker/docker-compose.yml up -d
 
 ## drush
-drush -install (composer v1 ?) composer require drush/drush:8.x
+drush -install (composer v1 ?) 
+
+composer require drush/drush:8.x
 
 ## erreur drush accès database
 
