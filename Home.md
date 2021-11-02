@@ -128,3 +128,16 @@ Default options are read from the following files in the given order:
 Accéder aux dossiers/fichiers wsl depuis Windows 
 
 (depuis l'explorateur Windows, dans la barre :) `\\wsl$\`
+
+# Drupal
+### Arborescence /sites/ pour debug Twig
+* site
+** development.services.yml
+** example.settings.local.php
+** example.sites/php
+** settings/local.php
+** /default/
+*** default.services.yml
+*** default.settings.php
+*** services.yml
+*** settings.php
