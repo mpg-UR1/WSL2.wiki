@@ -133,21 +133,21 @@ Accéder aux dossiers/fichiers wsl depuis Windows
 ### Arborescence /sites/ pour debug Twig
 * site
 
-** development.services.yml
+site/development.services.yml
 
-** example.settings.local.php
+site/example.settings.local.php
 
-** example.sites/php
+site/example.sites/php
 
-** settings/local.php
+site/settings/local.php
 
-** /default/
+* site/default/
 
-*** default.services.yml
+site/default/default.services.yml
 
-*** default.settings.php
+site/default/default.settings.php
 
-*** services.yml
+site/default/services.yml
 
-*** settings.php
+site/default/settings.php
 
