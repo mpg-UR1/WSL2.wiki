@@ -151,3 +151,12 @@ site/default/services.yml
 
 site/default/settings.php
 
+# Firefox
+
+Ajouter un site à Firefox Container :
+
+`1 - Inspect the Facebook Container AddOn: about:debugging#/runtime/this-firefox`
+`2 - Click "Inspect" in the Facebook Container`
+`3 - Go to tab "Console" and type: addDomainToFacebookContainer("https://api.whatsapp.com")`
+
+`You added https://api.whatsapp.com to the URLs in the Facebook Container, now I can use the API without Facebook Container blocking it.`
