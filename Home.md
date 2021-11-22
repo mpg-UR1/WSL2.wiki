@@ -147,15 +147,17 @@ si erreur de CSS après install de Drupal
 
 .htaccess -> #Header always set X-Content-Type-Options nosniff
 
-OU (fonctionne ici)
+**OU (fonctionne ici)**
 
-Dans settings.local.php in your settings.php
+Copier example.settings.local.php dans sites/default et le renommer settings.local.php
+
+Dans default/settings.php, décommenter
 
 `if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {`
   `include $app_root . '/' . $site_path . '/settings.local.php';`
 `}`
 
- ONLY in your local settings.local.php (not on your live enviroment) :
+Vérifier ces deux lignes dans settings.local.php :
 
 `$config['system.performance']['css']['preprocess'] = FALSE;`
 `$config['system.performance']['js']['preprocess'] = FALSE;`
