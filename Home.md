@@ -145,13 +145,11 @@ Changer les ports sur nginx : [lien](https://ubiq.co/tech-blog/change-nginx-port
 
 - Copier example.settings.local.php dans sites/default et le renommer settings.local.php
 
-- Dans default/settings.php, décommenter
+- Dans default/settings.php, décommenter (795 à 797)
 
-`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {
-
-  include $app_root . '/' . $site_path . '/settings.local.php';
-
-}`
+`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {`
+  `include $app_root . '/' . $site_path . '/settings.local.php';`
+`}`
 
 - Vérifier ces deux lignes dans settings.local.php :
 
