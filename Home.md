@@ -24,7 +24,9 @@
 
 `sudo apt install apache2 php libapache2-mod-php mariadb-server php-mysql`
 
-(modules nécessaires) `sudo apt install php-curl php-gd php-intl php-json php-mbstring php-xml php-zip`
+(modules nécessaires) 
+
+`sudo apt install php-curl php-gd php-intl php-json php-mbstring php-xml php-zip`
 
 (étape par étape)
 
@@ -56,7 +58,9 @@
 
 `sudo apt -y install php7.4`
 
-(modules supplémentaires) `$ sudo apt install php7.4-common php7.4-mysql php7.4-xml php7.4-xmlrpc php7.4-curl php7.4-gd php7.4-imagick php7.4-cli php7.4-dev php7.4-imap php7.4-mbstring php7.4-opcache php7.4-soap php7.4-zip php7.4-intl -y`
+(modules supplémentaires) 
+
+`sudo apt install php7.4-common php7.4-mysql php7.4-xml php7.4-xmlrpc php7.4-curl php7.4-gd php7.4-imagick php7.4-cli php7.4-dev php7.4-imap php7.4-mbstring php7.4-opcache php7.4-soap php7.4-zip php7.4-intl -y`
 
 
 ## composer :
