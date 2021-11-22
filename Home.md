@@ -85,7 +85,22 @@ composer.json -> "drush/drush": "8.x", #l163
 Vérifier que le terminal dans VSCode a toujours la mention "genie" sinon toutes les fonctions systemd ne fonctionneront plus (ou refaire genie -s)
 
 ## drush
-drush -install (composer v1 ?) 
+
+- https://github.com/drush-ops/drush/releases -  drush.phar 
+
+- Test
+`php drush.phar core-status`
+
+- rename + move
+`chmod +x drush.phar`
+
+`sudo mv drush.phar /usr/local/bin/drush`
+
+- Optional
+
+`drush init`
+
+(drush -install (composer v1 ?) =
 
 composer require drush/drush:8.x
 
