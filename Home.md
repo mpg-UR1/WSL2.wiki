@@ -82,6 +82,8 @@ composer.json -> "drush/drush": "8.x", #l163
 
 (`docker-compose-v1 -p ur1_external --project-directory ./.docker/ -f ./.docker/docker-compose.yml up -d` quand problème avec version de composer)
 
+Vérifier que le terminal dans VSCode a toujours la mention "genie" sinon toutes les fonctions systemd ne fonctionneront plus (ou refaire genie -s)
+
 ## drush
 drush -install (composer v1 ?) 
 
