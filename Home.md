@@ -1,3 +1,26 @@
+# Install Drupal 8 sous Ubuntu (WSL2)
+
+[toutes les étapes](https://www.arubacloud.com/tutorial/how-to-install-drupal-8-ubuntu-20.aspx)
+
+-install systemd ([ce lien peut aussi fonctionner](https://github.com/DamionGans/ubuntu-wsl2-systemd-script))
+
+
+`cd /tmp`
+`wget --content-disposition \`
+  `"https://gist.githubusercontent.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950/raw/952347f805045ba0e6ef7868b18f4a9a8dd2e47a/install-sg.sh"`
+
+`chmod +x /tmp/install-sg.sh`
+
+`/tmp/install-sg.sh && rm /tmp/install-sg.sh`
+
+`wsl --shutdown`
+
+`wsl genie -s`
+
+(test) `sudo systemctl status time-sync.target`
+
+
+
 ## composer :
 install composer 
 [https://getcomposer.org/doc/00-intro.md ](https://getcomposer.org/doc/00-intro.md )
@@ -72,13 +95,6 @@ sudo apt install docker sudo apt install docker-compose
 `sudo phpenmod pdo_mysql`
 
 `sudo service apache2 restart`
-
-### installation systemd sur WSL
-[https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950](https://gist.github.com/djfdyuruiry/6720faa3f9fc59bfdf6284ee1f41f950)
-
-pour démarrer systemd depuis wsl2
-
- `genie -s`
 
 si erreur de CSS après install de Drupal 
 -> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
