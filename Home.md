@@ -141,25 +141,17 @@ Changer les ports sur nginx : [lien](https://ubiq.co/tech-blog/change-nginx-port
 
 `sudo service apache2 restart`
 
-si erreur de CSS après install de Drupal 
--> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
-* installer lsb `sudo apt install lsb-core`
+### Absence de style après install de Drupal 
 
-.htaccess -> #Header always set X-Content-Type-Options nosniff
+- Copier example.settings.local.php dans sites/default et le renommer settings.local.php
 
-**OU (fonctionne ici)**
+- Dans default/settings.php, décommenter
 
-Copier example.settings.local.php dans sites/default et le renommer settings.local.php
-
-Dans default/settings.php, décommenter
-
-`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) 
-
-{`
+`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {`
   `include $app_root . '/' . $site_path . '/settings.local.php';`
 `}`
 
-Vérifier ces deux lignes dans settings.local.php :
+- Vérifier ces deux lignes dans settings.local.php :
 
 `$config['system.performance']['css']['preprocess'] = FALSE;`
 
@@ -167,6 +159,13 @@ Vérifier ces deux lignes dans settings.local.php :
 
 NOTE: those settings can probably be found in sites/default.settings.local.php which you can copy to sites/default/settings.local.php and make use of. ([lien stack](https://drupal.stackexchange.com/questions/221268/how-to-disable-aggregation-from-either-drush-or-phpmyadmin)
 
+**OU**
+
+-> suivre les procédures de ce [ce site](https://linuxhint.com/fixwsl-drupal-setup-problems/)
+
+* installer lsb `sudo apt install lsb-core`
+
+.htaccess -> #Header always set X-Content-Type-Options nosniff
 ### Problèmes création de dossiers/fichiers (permissions) :
 
 * `cd 'RACINE_PROJET'/.../sites` 
