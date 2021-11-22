@@ -153,13 +153,16 @@ Copier example.settings.local.php dans sites/default et le renommer settings.loc
 
 Dans default/settings.php, décommenter
 
-`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) {`
+`if (file_exists($app_root . '/' . $site_path . '/settings.local.php')) 
+
+{`
   `include $app_root . '/' . $site_path . '/settings.local.php';`
 `}`
 
 Vérifier ces deux lignes dans settings.local.php :
 
 `$config['system.performance']['css']['preprocess'] = FALSE;`
+
 `$config['system.performance']['js']['preprocess'] = FALSE;`
 
 NOTE: those settings can probably be found in sites/default.settings.local.php which you can copy to sites/default/settings.local.php and make use of. ([lien stack](https://drupal.stackexchange.com/questions/221268/how-to-disable-aggregation-from-either-drush-or-phpmyadmin)
