@@ -62,18 +62,25 @@
 
 `sudo apt install php7.4-common php7.4-mysql php7.4-xml php7.4-xmlrpc php7.4-curl php7.4-gd php7.4-imagick php7.4-cli php7.4-dev php7.4-imap php7.4-mbstring php7.4-opcache php7.4-soap php7.4-zip php7.4-intl -y`
 
-
 ## composer :
-install composer 
-[https://getcomposer.org/doc/00-intro.md ](https://getcomposer.org/doc/00-intro.md )
 
 composer v1 et V2 simultanément
 [ https://joostvanveen.com/run-composer-1-and-2-simultaniously]( https://joostvanveen.com/run-composer-1-and-2-simultaniously)
 
+install composer 
+[https://getcomposer.org/doc/00-intro.md ](https://getcomposer.org/doc/00-intro.md )
+
+install docker-composer [page](https://docs.docker.com/compose/install/)
+
+vérifier que docker est bien lancé côté Windows
 
 composer.json -> "drush/drush": "8.x", #l163
 
-docker-compose-v1 -p ur1_external --project-directory ./.docker/ -f ./.docker/docker-compose.yml up -d
+# lancement install drupal
+
+`make install`
+
+(`docker-compose-v1 -p ur1_external --project-directory ./.docker/ -f ./.docker/docker-compose.yml up -d` quand problème avec version de composer)
 
 ## drush
 drush -install (composer v1 ?) 
@@ -83,7 +90,6 @@ composer require drush/drush:8.x
 ## erreur drush accès database
 
 `sudo apt-get install mysql-server`
-
 
 `sudo apt-get install mysql-client`
 
@@ -114,11 +120,6 @@ Changer les ports sur nginx : [lien](https://ubiq.co/tech-blog/change-nginx-port
 `sudo service apache2 restart`
 
 `sudo service apache2 --full-restart`
-
-
-## dev container : 
-sudo apt install docker sudo apt install docker-compose
-
 
 
 # Ubuntu
