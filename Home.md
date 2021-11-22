@@ -198,7 +198,7 @@ site/example.settings.local.php
 
 site/example.sites/php
 
-site/settings/local.php
+site/settings.local.php
 
 * site/default/
 
