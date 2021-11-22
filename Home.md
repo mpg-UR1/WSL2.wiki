@@ -2,7 +2,7 @@
 
 [toutes les étapes](https://www.arubacloud.com/tutorial/how-to-install-drupal-8-ubuntu-20.aspx)
 
--install systemd ([ce lien peut aussi fonctionner](https://github.com/DamionGans/ubuntu-wsl2-systemd-script))
+- install systemd ([ce lien peut aussi fonctionner](https://github.com/DamionGans/ubuntu-wsl2-systemd-script))
 
 
 `cd /tmp`
