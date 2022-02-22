@@ -147,6 +147,11 @@ Changer les ports sur nginx : [lien](https://ubiq.co/tech-blog/change-nginx-port
 
 `sudo apt-get install apt-fast`  
 
+## rsync
+src et dst identiques
+
+rsync -avu --delete "src" "dst"
+
 
 ### Problèmes MySQL et Drush
 
