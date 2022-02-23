@@ -152,6 +152,9 @@ src et dst identiques
 
 rsync -avu --delete "src" "dst"
 
+## permission denied
+`sudo find /home/ -type d -user root -exec sudo chown -R $USER: {}  \;`
+
 
 ### Problèmes MySQL et Drush
 
