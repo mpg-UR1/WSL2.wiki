@@ -155,6 +155,7 @@ rsync -avu --delete "src" "dst"
 ## permission denied
 `sudo find /home/ -type d -user root -exec sudo chown -R $USER: {}  \;`
 `find /home/ -type d -exec chmod 755 {} \;`
+`sudo chown -R username /path/to/working/directory` <- ok 03/2022
 
 
 ### Problèmes MySQL et Drush
