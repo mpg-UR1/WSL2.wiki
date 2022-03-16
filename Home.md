@@ -211,6 +211,10 @@ Default options are read from the following files in the given order:
 
 [https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5](https://oglimmer.medium.com/a-working-wsl-2-ubuntu-development-setup-332e64034e5)
 
+## 
+
+[credentials windows/wsl](https://github.com/microsoft/vscode-docs/blob/vnext/docs/remote/troubleshooting.md#sharing-git-credentials-between-windows-and-wsl)
+
 # Gulp
 `npx gulp`
 
