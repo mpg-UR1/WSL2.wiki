@@ -158,6 +158,9 @@ rsync -avu --delete "src" "dst"
 `sudo chown -R username /path/to/working/directory` <- ok 03/2022
 
 
+###
+[how to install MySQL on WSL2](https://pen-y-fan.github.io/2021/08/08/How-to-install-MySQL-on-WSL-2-Ubuntu/)
+
 ### Problèmes MySQL et Drush
 
 `sudo apt-get install php7.0-mysql`
