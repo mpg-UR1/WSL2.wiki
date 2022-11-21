@@ -228,13 +228,13 @@ Accéder aux dossiers/fichiers wsl depuis Windows
 
 Problème "not reachable" depuis wsl2
 
-`netsh winsock reset `
+`netsh winsock reset 
 
-`netsh int ip reset all`
+netsh int ip reset all
 
-`netsh winhttp reset proxy`
+netsh winhttp reset proxy
 
-`ipconfig /flushdns`
+ipconfig /flushdns`
 
 
 # Drupal
