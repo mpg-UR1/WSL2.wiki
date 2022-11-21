@@ -226,6 +226,12 @@ Accéder aux dossiers/fichiers wsl depuis Windows
 
 (depuis l'explorateur Windows, dans la barre :) `\\wsl$\`
 
+Problème "not reachable" depuis wsl2
+`netsh winsock reset `
+`netsh int ip reset all`
+`netsh winhttp reset proxy`
+`ipconfig /flushdns`
+
 # Drupal
 ### Arborescence /sites/ pour debug Twig
 * site
