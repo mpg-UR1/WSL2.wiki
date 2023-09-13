@@ -240,6 +240,9 @@ Problème "not reachable" depuis wsl2
 
 `ipconfig /flushdns`
 
+Échec de l'exécution du serveur :
+
+`netsh winsock reset` + reboot
 
 # Drupal
 ### Arborescence /sites/ pour debug Twig
